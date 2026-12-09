@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超凡影业《十二星座之罪孽都市》— 星座悬疑剧集与都市命运叙事</title>
+<meta name="description" content="超凡影业出品的《十二星座之罪孽都市》以十二星座性格为线索，在一座被欲望与秘密笼罩的都市中展开悬疑叙事，本文详解剧集人物、罪案线索与拍摄幕后。">
+<meta name="keywords" content="超凡影业,十二星座之罪孽都市,星座悬疑,都市剧集,星座性格">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.chaofan-studio.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieSeries",
+  "name": "十二星座之罪孽都市",
+  "alternateName": "Zodiac Sins: City of Shadows",
+  "description": "超凡影业出品的都市星座悬疑剧集，以十二星座性格为叙事线索，讲述一座现代都市中十二桩相互牵连的罪案与人心纠葛。",
+  "productionCompany": {
+    "@type": "Organization",
+    "name": "超凡影业",
+    "url": "https://www.chaofan-studio.example/"
+  },
+  "genre": ["悬疑", "都市", "剧情"],
+  "inLanguage": "zh-CN",
+  "numberOfSeasons": 2,
+  "countryOfOrigin": {"@type": "Country", "name": "中国"}
+}
+</script>
+<style>
+  :root{
+    --ink:#12203a;
+    --ink-soft:#3c4c68;
+    --brand:#1f5f8b;
+    --brand-deep:#143d5c;
+    --accent:#c98a2e;
+    --accent-soft:#f3e3c6;
+    --mist:#eef3f7;
+    --card:#ffffff;
+    --line:#d7e1ea;
+    --ok:#1e7a5d;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(18,32,58,.09);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,#f7fafc 0%,#eef3f7 100%);
+    line-height:1.85;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  section{padding:clamp(44px,6vw,86px) 0}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);font-size:1.12rem}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+    background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--brand-deep),var(--brand));
+    position:relative;
+  }
+  .logo .mark::after{content:"";position:absolute;inset:9px;border-radius:50%;background:#fff}
+  .logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:4px;flex-wrap:wrap}
+  nav.main a{display:block;padding:8px 12px;border-radius:9px;font-size:.92rem;color:var(--ink);transition:background .2s,color .2s}
+  nav.main a:hover,nav.main a:focus-visible{background:var(--mist);color:var(--brand-deep);text-decoration:none}
+  .nav-toggle{
+    margin-left:auto;display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    border-radius:10px;padding:8px 12px;font-size:.9rem;cursor:pointer;
+  }
+  .searchbox{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:4px 8px;background:#fff}
+  .searchbox input{border:0;outline:0;background:transparent;width:130px;font-size:.88rem;color:var(--ink)}
+  .searchbox button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:6px 10px;font-size:.82rem;cursor:pointer;transition:background .2s}
+  .searchbox button:hover{background:var(--accent);color:#211a0a}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 420px at 82% 8%,rgba(201,138,46,.35),transparent 62%),
+      radial-gradient(700px 460px at 8% 90%,rgba(31,95,139,.55),transparent 65%),
+      linear-gradient(140deg,#101c33 0%,#16324b 55%,#0f1a2c 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+    background-size:34px 34px;opacity:.5;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,54px);align-items:center;padding:clamp(52px,7vw,92px) 0}
+  .kicker{display:inline-block;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:#f0d5a6;border:1px solid rgba(240,213,166,.5);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+  h1{font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.24;margin:0 0 16px;letter-spacing:.01em}
+  .hero p.lead{color:#d9e5ee;font-size:clamp(.95rem,1.1vw,1.08rem);max-width:52ch;margin:0 0 26px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:11px;padding:11px 22px;font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s}
+  .btn-primary{background:var(--accent);color:#231a08;box-shadow:0 8px 22px rgba(201,138,46,.32)}
+  .btn-primary:hover{background:#e0a04a;transform:translateY(-2px);text-decoration:none;color:#231a08}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;color:#fff;transform:translateY(-2px)}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:18px;box-shadow:0 28px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16)}
+  .hero-figure figcaption{font-size:.78rem;color:#b9cad9;margin-top:10px;text-align:right}
+  .hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:30px;flex-wrap:wrap}
+  .hero-stats div{min-width:88px}
+  .hero-stats b{display:block;font-size:1.5rem;color:#f2d7a8;letter-spacing:.02em}
+  .hero-stats span{font-size:.78rem;color:#b7c8d8}
+
+  /* 通用标题 */
+  .sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,38px)}
+  .sec-head .eyebrow{font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 8px}
+  h2{font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.35;margin:0 0 12px;color:var(--brand-deep)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.24rem);margin:0 0 8px;color:var(--ink)}
+  .sec-head p{margin:0;color:var(--ink-soft)}
+  .divider{width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin:14px 0 0}
+
+  /* 概览卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.2vw,26px);box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,32,58,.14);border-color:#bccfdd}
+  .card .icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--mist);color:var(--brand);font-weight:800;margin-bottom:12px}
+  .card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+  /* 星座筛选 */
+  .filterbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:7px 15px;font-size:.85rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s,transform .18s;
+  }
+  .chip:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .zodiac-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.8vw,20px)}
+  .zodiac{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+    transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+  }
+  .zodiac:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4d5e2}
+  .zodiac .tag{font-size:.72rem;letter-spacing:.1em;color:var(--accent);font-weight:700}
+  .zodiac h3{margin:6px 0 6px;font-size:1.02rem}
+  .zodiac p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+  .zodiac .num{position:absolute;top:12px;right:14px;font-size:1.5rem;font-weight:800;color:#eaf0f5}
+  .no-result{padding:22px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);display:none;background:#fff}
+  .no-result.show{display:block}
+
+  /* 人物 */
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px)}
+  .person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s}
+  .person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .person img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .person .body{padding:16px 18px 20px}
+  .person h3{margin:0 0 4px}
+  .person .role{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:8px}
+  .person p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+  .person button{margin-top:12px;border:1px solid var(--line);background:#fff;color:var(--brand-deep);border-radius:9px;padding:7px 14px;font-size:.82rem;cursor:pointer;transition:background .2s,color .2s}
+  .person button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  /* 剧情时间线 */
+  .timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 26px 18px}
+  .timeline li::before{content:"";position:absolute;left:-9px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+  .timeline li:nth-child(even)::before{border-color:var(--accent)}
+  .timeline h3{margin:0 0 4px;font-size:1.04rem}
+  .timeline span.ep{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+  .timeline p{margin:4px 0 0;color:var(--ink-soft);font-size:.93rem}
+
+  /* 内幕双栏 */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+  .split figure{margin:0}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .split figcaption{font-size:.78rem;color:var(--ink-soft);margin-top:8px}
+  .facts{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+  .facts li{display:flex;gap:10px;font-size:.93rem;color:var(--ink-soft)}
+  .facts b{color:var(--brand-deep);min-width:84px;flex:0 0 auto}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:12px;max-width:900px}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+    padding:16px 18px;font-size:.97rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+  }
+  .faq-q:hover{background:var(--mist)}
+  .faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.05rem}
+  .faq.open .arrow{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+  .faq.open .faq-a{max-height:340px}
+  .faq-a p{margin:0 0 16px;color:var(--ink-soft);font-size:.92rem}
+
+  /* 互动条 */
+  .interact{
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;box-shadow:var(--shadow);
+  }
+  .interact button{
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:10px;padding:9px 16px;font-size:.88rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:7px;transition:background .2s,color .2s,border-color .2s,transform .18s;
+  }
+  .interact button:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-deep)}
+  .interact button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .interact button.saved{background:var(--ok);color:#fff;border-color:var(--ok)}
+  .interact .count{font-variant-numeric:tabular-nums;font-weight:700}
+
+  /* 评论 */
+  .comment-box{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .comment-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;resize:vertical;
+    font-family:inherit;font-size:.9rem;color:var(--ink);min-height:84px;background:#fbfdff;
+  }
+  .comment-box textarea:focus{border-color:var(--brand);outline:2px solid rgba(31,95,139,.2)}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:12px;flex-wrap:wrap}
+  .comment-actions span{font-size:.8rem;color:var(--ink-soft)}
+  .comment-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+  .comment-list li{background:var(--mist);border-radius:10px;padding:10px 14px;font-size:.9rem;color:var(--ink-soft)}
+  .comment-list b{color:var(--brand-deep);margin-right:6px}
+
+  /* 订阅 */
+  .cta{
+    background:linear-gradient(135deg,#143d5c,#1f5f8b 60%,#2b7aa8);
+    color:#fff;border-radius:20px;padding:clamp(26px,4vw,52px);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;
+    box-shadow:0 24px 60px rgba(20,61,92,.28);
+  }
+  .cta h2{color:#fff;margin-top:0}
+  .cta p{color:#d6e6f2;margin:0 0 16px}
+  .subform{display:flex;gap:8px;flex-wrap:wrap}
+  .subform input{
+    flex:1 1 200px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+    color:#fff;border-radius:10px;padding:11px 14px;font-size:.92rem;font-family:inherit;
+  }
+  .subform input::placeholder{color:#c3d7e6}
+  .subform input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+  .subform button{border:0;border-radius:10px;background:var(--accent);color:#231a08;font-weight:700;padding:11px 20px;cursor:pointer;transition:background .2s,transform .18s}
+  .subform button:hover{background:#e0a04a;transform:translateY(-2px)}
+  .form-msg{font-size:.85rem;margin-top:10px;color:#ffe4b3;min-height:1.2em}
+
+  /* 页脚 */
+  footer{background:#0f1a2c;color:#b7c8d8;padding:clamp(36px,5vw,58px) 0 26px;margin-top:20px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr;gap:26px}
+  footer h3{color:#fff;font-size:.98rem;margin:0 0 12px}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  footer a{color:#b7c8d8;font-size:.88rem}
+  footer a:hover{color:var(--accent)}
+  footer p{font-size:.86rem;color:#93a8bb;margin:0 0 10px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:.8rem;color:#8199ad;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* Toast / 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);
+    background:var(--ink);color:#fff;padding:11px 22px;border-radius:11px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:88vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px);background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(15,26,44,.55);display:none;place-items:center;z-index:100;padding:20px;
+  }
+  .modal.show{display:grid}
+  .modal-card{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+  .modal-card h3{margin-top:0;color:var(--brand-deep)}
+  .modal-card p{color:var(--ink-soft);font-size:.92rem}
+  .modal-close{position:absolute;top:10px;right:12px;border:0;background:transparent;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink-soft)}
+  .modal-close:hover{color:var(--accent)}
+
+  /* 响应式 */
+  @media (min-width:1025px){
+    .zodiac-grid{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:32px}
+    .hero-figure{max-width:640px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .zodiac-grid{grid-template-columns:repeat(3,1fr)}
+    .people{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:0 16px 30px rgba(18,32,58,.12)}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;padding:10px 4vw 16px;gap:2px}
+    nav.main a{padding:12px}
+    .searchbox{display:none}
+    .grid-3{grid-template-columns:1fr}
+    .zodiac-grid{grid-template-columns:repeat(2,1fr)}
+    .people{grid-template-columns:1fr}
+    .hero-stats{gap:18px}
+    .hero-stats b{font-size:1.25rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .zodiac-grid{grid-template-columns:1fr}
+    .interact button{flex:1 1 45%;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="超凡影业首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>超凡影业<small>CHAOFAN PICTURES</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">剧集概览</a></li>
+        <li><a href="#zodiac">十二星座</a></li>
+        <li><a href="#story">罪孽脉络</a></li>
+        <li><a href="#people">人物阵容</a></li>
+        <li><a href="#insight">幕后解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅</a></li>
+      </ul>
+    </nav>
+    <div class="searchbox" role="search">
+      <label for="zodiacSearch" class="sr-only" style="position:absolute;left:-9999px">搜索星座角色</label>
+      <input id="zodiacSearch" type="search" placeholder="搜索星座 / 角色" autocomplete="off">
+      <button type="button" id="searchBtn">查找</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">超凡影业 · 都市星座悬疑剧集</span>
+        <h1 id="heroTitle">十二星座之罪孽都市</h1>
+        <p class="lead">当星图为一座城市写下性格，欲望便有了形状。超凡影业历时两年打造的《十二星座之罪孽都市》，把十二种星座气质放进同一张城市地图：有人用执着追查真相，有人用圆滑掩埋旧事，有人以温柔换取筹码。罪孽不是天注定，而是一次次选择叠加的结果。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">进入罪孽脉络</a>
+          <a class="btn btn-ghost" href="#zodiac">查看星座角色</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2 季</b><span>已播出季数</span></div>
+          <div><b>12 桩</b><span>相互牵连的案件</span></div>
+          <div><b>36 集</b><span>都市悬疑叙事</span></div>
+          <div><b>4.7 分</b><span>观众口碑评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="《十二星座之罪孽都市》中的都市夜景，高楼与霓虹灯映出罪孽都市的悬疑氛围" width="900" height="600" loading="eager">
+        <figcaption>都市夜景是《十二星座之罪孽都市》的第十二位主角</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Series Overview</p>
+        <h2 id="overviewTitle">一部把星座性格写进都市罪案的剧集</h2>
+        <p>《十二星座之罪孽都市》并不把星座当作占卜工具，而是把它当成人物动机的隐喻：同一座城市里，十二种看待世界的方式彼此碰撞，才让一桩旧案有了被重新翻开的可能。超凡影业在叙事结构上采用“单集一星座、五集一主线”的方式，既让新观众能单集进入，也让追更的观众在主线上层层递进。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">星</div>
+          <h3>星座即人物动机</h3>
+          <p>剧集没有把十二星座简单标签化，而是提炼出每种性格在压力下的偏移方向。白羊座的莽撞在追凶时是利器，在关系里却成为伤口；天秤座的平衡感能调停冲突，也可能让人迟迟不敢做决定。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">城</div>
+          <h3>都市是叙事容器</h3>
+          <p>旧城区、天桥下、通宵便利店、凌晨的地铁末班车，《十二星座之罪孽都市》用大量真实的城市切面承载剧情。城市不是背景板，而是会替角色保守秘密、也会在关键时刻泄密的存在。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">罪</div>
+          <h3>罪孽来自选择</h3>
+          <p>片名里的“罪孽”并非宗教审判，而是指每一个看似合理的私心累积出的后果。超凡影业在剧本阶段设置了“选择回溯表”，让每一桩案件都能找到人物性格与处境的双重成因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 星座筛选 -->
+  <section id="zodiac" aria-labelledby="zodiacTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Twelve Signs</p>
+        <h2 id="zodiacTitle">十二星座角色与他们的罪孽坐标</h2>
+        <p>点击标签可按元素属性筛选，也可以在上方搜索框输入星座或角色名。每个星座都对应《十二星座之罪孽都市》中的一条人物支线，他们在同一座城市里交错，才让主线逐渐浮出水面。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="filterbar" id="filterBar" aria-label="按星座元素筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="fire" type="button">火象</button>
+        <button class="chip" data-filter="earth" type="button">土象</button>
+        <button class="chip" data-filter="air" type="button">风象</button>
+        <button class="chip" data-filter="water" type="button">水象</button>
+      </div>
+      <div class="zodiac-grid" id="zodiacGrid">
+        <article class="zodiac" data-element="fire" data-name="白羊座 沈戈">
+          <span class="num">01</span><span class="tag">火象 · 白羊座</span>
+          <h3>沈戈 · 追凶记者</h3>
+          <p>凭直觉行动的调查记者，为一条旧线索可以连熬三夜。她的罪孽是“以正义之名不肯停手”，也正因此撞见了都市最不愿被翻开的角落。</p>
+        </article>
+        <article class="zodiac" data-element="earth" data-name="金牛座 陆敬安">
+          <span class="num">02</span><span class="tag">土象 · 金牛座</span>
+          <h3>陆敬安 · 旧楼房东</h3>
+          <p>握住整条旧街铺面的人，讲究稳妥也讲究账目。他的固执守住了老街的烟火气，也守住了某些不该被守住的秘密。</p>
+        </article>
+        <article class="zodiac" data-element="air" data-name="双子座 梁予欢">
+          <span class="num">03</span><span class="tag">风象 · 双子座</span>
+          <h3>梁予欢 · 深夜主播</h3>
+          <p>同时经营三个身份的网络主播，靠信息差在都市里游走。她最早察觉线索异常，也最早学会了装作什么都没看见。</p>
+        </article>
+        <article class="zodiac" data-element="water" data-name="巨蟹座 温以宁">
+          <span class="num">04</span><span class="tag">水象 · 巨蟹座</span>
+          <h3>温以宁 · 社区护士</h3>
+          <p>习惯照顾所有人的社区护士，把家看得比什么都重。当家庭与真相冲突，她的温柔第一次变成了难以启齿的隐瞒。</p>
+        </article>
+        <article class="zodiac" data-element="fire" data-name="狮子座 裴照">
+          <span class="num">05</span><span class="tag">火象 · 狮子座</span>
+          <h3>裴照 · 剧院投资人</h3>
+          <p>习惯站在聚光灯下的投资人，用体面撑起整条文化街。他的骄傲让他在关键时刻宁可独自承担，也不愿承认判断失误。</p>
+        </article>
+        <article class="zodiac" data-element="earth" data-name="处女座 苏念">
+          <span class="num">06</span><span class="tag">土象 · 处女座</span>
+          <h3>苏念 · 档案管理员</h3>
+          <p>城市档案室最安静的人，记得每一份文件的编号。她的细致让主线有了证据，也让某些被销毁的记录重新有了重量。</p>
+        </article>
+        <article class="zodiac" data-element="air" data-name="天秤座 何知远">
+          <span class="num">07</span><span class="tag">风象 · 天秤座</span>
+          <h3>何知远 · 调解律师</h3>
+          <p>擅长让双方都满意的律师，最怕的不是输官司，而是必须选边。他的犹豫拖延了真相，也保护过不该被保护的人。</p>
+        </article>
+        <article class="zodiac" data-element="water" data-name="天蝎座 江砚">
+          <span class="num">08</span><span class="tag">水象 · 天蝎座</span>
+          <h3>江砚 · 夜班刑警</h3>
+          <p>把情绪藏在沉默里的刑警，对旧案的执念近乎偏执。他相信每座城市都有暗河，而暗河终会流向同一个出口。</p>
+        </article>
+        <article class="zodiac" data-element="fire" data-name="射手座 罗一舟">
+          <span class="num">09</span><span class="tag">火象 · 射手座</span>
+          <h3>罗一舟 · 长途司机</h3>
+          <p>跑遍城郊线路的货车司机，是都市消息最灵通的流动节点。他热爱自由，也因一次顺路的善意被卷进主线。</p>
+        </article>
+        <article class="zodiac" data-element="earth" data-name="摩羯座 黎颂">
+          <span class="num">10</span><span class="tag">土象 · 摩羯座</span>
+          <h3>黎颂 · 城建项目经理</h3>
+          <p>把图纸当成信仰的项目经理，推进旧城改造毫不含糊。她的责任感让城市更新落地，也让一些旧关系失去了缓冲。</p>
+        </article>
+        <article class="zodiac" data-element="air" data-name="水瓶座 白鹿">
+          <span class="num">11</span><span class="tag">风象 · 水瓶座</span>
+          <h3>白鹿 · 独立程序员</h3>
+          <p>在城市数据里寻找规律的独立开发者，相信一切异常都能被量化。她拼出主线最关键的一张关系网，也意识到人心并不总能建模。</p>
+        </article>
+        <article class="zodiac" data-element="water" data-name="双鱼座 顾梦潮">
+          <span class="num">12</span><span class="tag">水象 · 双鱼座</span>
+          <h3>顾梦潮 · 小剧场演员</h3>
+          <p>在小剧场演了七年配角的女演员，共情能力极强。她用一个即兴的台词，把整条主线推向了不得不面对的结局。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的星座角色，请尝试其他关键词，例如“天蝎座”或“刑警”。</p>
+    </div>
+  </section>
+
+  <!-- 剧情脉络 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Story Arc</p>
+        <h2 id="storyTitle">罪孽都市的五段式脉络</h2>
+        <p>《十二星座之罪孽都市》的主线并非线性推进，而是以五组关键事件串联。每一组都由不同星座角色触发，最终在城市中心的那场雨夜收束。以下内容按播出顺序梳理，不含关键结局。</p>
+        <div class="divider"></div>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="ep">第一段 · 旧楼失火</span>
+          <h3>一场被判定为意外的火灾</h3>
+          <p>旧城区一栋居民楼在凌晨起火，调查结论指向线路老化。沈戈在采访中发现，火场附近的三家店铺都在同一天更换了监控，陆敬安的账目成了第一条线索。</p>
+        </li>
+        <li>
+          <span class="ep">第二段 · 深夜直播</span>
+          <h3>一段被剪辑过的录音</h3>
+          <p>梁予欢的直播回放里出现了一段陌生男声。白鹿把声音波形与城市公共数据交叉比对，发现录音时间与某次市政会议重叠，主线的第二条支线由此打开。</p>
+        </li>
+        <li>
+          <span class="ep">第三段 · 档案失踪</span>
+          <h3>一份不存在的编号</h3>
+          <p>苏念发现档案室缺失了一组编号，恰好对应旧改项目的审批记录。黎颂承认流程有瑕疵，却坚称从未授意任何人销毁材料。何知远第一次在调解中沉默。</p>
+        </li>
+        <li>
+          <span class="ep">第四段 · 剧场偶遇</span>
+          <h3>一句即兴的台词</h3>
+          <p>顾梦潮在演出中即兴加入一句台词，意外说中了旧案的某个细节。江砚顺着这句台词重查夜班记录，温以宁则第一次向警方坦白了自己当年的选择。</p>
+        </li>
+        <li>
+          <span class="ep">第五段 · 雨夜收束</span>
+          <h3>十二个人的同一晚</h3>
+          <p>雨夜，十二位角色因不同理由出现在同一片街区。裴照的剧院、罗一舟的货车、江砚的旧案卷宗，在这一夜同时抵达终点。罪孽被说出口，城市才重新开始呼吸。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section id="people" aria-labelledby="peopleTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Cast</p>
+        <h2 id="peopleTitle">人物阵容与表演看点</h2>
+        <p>超凡影业在选角上强调“性格底色与演员气质的贴合”。《十二星座之罪孽都市》的群像戏密度很高，大量双人对手戏发生在便利店、天桥和电梯间，靠表演而非台词推动信息。</p>
+        <div class="divider"></div>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="饰演追凶记者沈戈的演员，在《十二星座之罪孽都市》中呈现白羊座的执着气质" width="700" height="525" loading="lazy">
+          <div class="body">
+            <h3>沈戈 · 白羊座</h3>
+            <p class="role">追凶记者 / 主线推动者</p>
+            <p>她把“不撞南墙不回头”演成了职业习惯。面对旧案，她的台词总是很短，情绪却全在步速和回头的那一下。</p>
+            <button type="button" class="author-btn" data-person="沈戈">演员信息</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="饰演夜班刑警江砚的演员，在《十二星座之罪孽都市》中展现天蝎座的克制与执念" width="700" height="525" loading="lazy">
+          <div class="body">
+            <h3>江砚 · 天蝎座</h3>
+            <p class="role">夜班刑警 / 旧案执念者</p>
+            <p>几乎不解释自己的判断，只用行动逼近真相。他和沈戈的对手戏是全剧信息密度最高的段落，几乎没有一句废话。</p>
+            <button type="button" class="author-btn" data-person="江砚">演员信息</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="饰演社区护士温以宁的演员，在《十二星座之罪孽都市》中呈现巨蟹座的温柔与隐瞒" width="700" height="525" loading="lazy">
+          <div class="body">
+            <h3>温以宁 · 巨蟹座</h3>
+            <p class="role">社区护士 / 情感支点</p>
+            <p>她的照顾欲是整部剧最柔软的部分，也是最先出现裂缝的部分。坦白那场戏几乎没有配乐，全靠呼吸节奏撑住。</p>
+            <button type="button" class="author-btn" data-person="温以宁">演员信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 幕后解析 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow" style="font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 8px">Behind the Scenes</p>
+          <h2 id="insightTitle">幕后解析：星座不是标签，是压力测试</h2>
+          <p>《十二星座之罪孽都市》的编剧组在前期做了一件并不常见的事：为十二位主要角色分别写了一份“压力下的性格偏移表”。也就是说，剧集关心的不是一个人平时像什么星座，而是当他被逼到墙角时，会优先牺牲什么、守住什么。</p>
+          <p>这种写法让罪孽有了层次。观众很难简单判定谁是坏人：沈戈的执着会伤人，何知远的圆融会误事，黎颂的责任感会压过个体感受。超凡影业希望呈现的，是一座城市里每个人都“有点道理”的困局。</p>
+          <ul class="facts">
+            <li><b>拍摄周期</b>两年筹备，十一个月拍摄，横跨三个季节的旧城区实景。</li>
+            <li><b>美术基调</b>蓝灰为主色，暖黄只出现在人物真正松弛的时刻。</li>
+            <li><b>声音设计</b>城市底噪贯穿全剧，雨声被当作情绪转场的信号。</li>
+            <li><b>叙事节奏</b>单集一星座，五集一主线，结尾留白不强行收束。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="《十二星座之罪孽都市》拍摄现场的电影院场景，暖色灯光与冷色街景形成对比" width="900" height="600" loading="lazy">
+          <figcaption>剧院与小剧场是剧中反复出现的关键空间</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 + FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">观众常见问答与互动</h2>
+        <p>以下回答围绕《十二星座之罪孽都市》的观看顺序、星座设定与制作信息整理。你也可以为这篇介绍点赞、收藏，或复制链接分享给同样追剧的朋友。</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="interact" id="interactBar">
+        <button type="button" id="likeBtn" aria-pressed="false">👍 点赞 <span class="count" id="likeCount">326</span></button>
+        <button type="button" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button type="button" id="copyBtn">🔗 复制链接</button>
+        <button type="button" id="shareBtn">📣 分享提示</button>
+      </div>
+
+      <div class="faq-list" style="margin-top:26px">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">《十二星座之罪孽都市》需要按星座顺序看吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必严格按顺序。剧集采用“单集一星座、五集一主线”的结构，任意一集都能独立理解人物处境；但若想完整体会主线，建议按播出顺序观看，尤其是第四段与第五段之间的呼应较多。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">剧中的星座设定是占星吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是占卜意义上的占星。《十二星座之罪孽都市》把星座当作人物性格与行为模式的隐喻工具，重点在于压力下的选择，而不是预测命运。超凡影业在宣传中也多次强调这一点。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">这部剧适合什么类型的观众？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合喜欢都市悬疑、群像叙事和人物心理刻画的观众。剧集节奏偏沉稳，信息埋在对话与场景细节里，适合连续观看并留意前后呼应。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">有哪些值得二刷的细节？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议留意三处：旧楼火灾当晚的监控角度、深夜直播录音的背景底噪、以及小剧场台词本上的批注。这三处细节分别对应主线三条支线的关键证据。</p></div>
+        </div>
+      </div>
+
+      <div class="comment-box">
+        <h3 style="margin-top:4px">说说你心中的星座角色</h3>
+        <label for="commentInput" style="position:absolute;left:-9999px">评论内容</label>
+        <textarea id="commentInput" placeholder="例如：天蝎座的江砚最打动我，他查案的方式像在跟自己较劲……"></textarea>
+        <div class="comment-actions">
+          <span id="commentTip">评论仅保存在当前页面，不会上传。</span>
+          <button class="btn btn-primary" type="button" id="commentBtn" style="padding:8px 18px;font-size:.86rem">发布评论</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>星轨观察员</b>双鱼座的顾梦潮那句即兴台词，回看第二遍才发现前面早有铺垫。</li>
+          <li><b>旧城散步者</b>喜欢这种不急着给答案的都市剧，每个人都有自己的道理。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">订阅超凡影业剧集通讯</h2>
+          <p>获取《十二星座之罪孽都市》的角色特辑、幕后手记与主创新动态。每月一封，不打扰。</p>
+        </div>
+        <form class="subform" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱" autocomplete="email">
+          <button type="submit">订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>超凡影业</h3>
+        <p>专注都市题材与群像叙事的影视制作公司。以《十二星座之罪孽都市》为代表作，持续探索城市、性格与选择之间的关系。</p>
+        <p>商务合作：hello@chaofan-studio.example</p>
+      </div>
+      <div>
+        <h3>剧集</h3>
+        <ul>
+          <li><a href="#overview">剧集概览</a></li>
+          <li><a href="#zodiac">十二星座角色</a></li>
+          <li><a href="#story">罪孽脉络</a></li>
+          <li><a href="#people">人物阵容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#insight">幕后解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅通讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#join">剧集通讯</a></li>
+          <li><a href="#faq">观众互动</a></li>
+          <li><a href="#people">演员访谈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 超凡影业 · 十二星座之罪孽都市 官方介绍页</span>
+      <span>页面内容为剧集宣传信息整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">演员信息</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 星座筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.zodiac'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('zodiacSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var el = item.getAttribute('data-element');
+      var name = (item.getAttribute('data-name') || '') + ' ' + item.textContent;
+      var okEl = (currentFilter === 'all' || el === currentFilter);
+      var okQ = !q || name.toLowerCase().indexOf(q) !== -1;
+      var show = okEl && okQ;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    if(q){
+      var n = items.filter(function(i){ return i.style.display !== 'none'; }).length;
+      toast(n > 0 ? '找到 ' + n + ' 位相关星座角色' : '没有匹配结果，请换个关键词试试');
+      document.getElementById('zodiac').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    n += liked ? 1 : -1;
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '已点赞，感谢支持十二星座之罪孽都市' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    toast(saved ? '已收藏本页，稍后可在浏览器书签中找到' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch(err){ ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? '链接已复制到剪贴板' : '复制失败，请手动复制浏览器地址');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'十二星座之罪孽都市', text:'超凡影业都市星座悬疑剧集', url:window.location.href})
+        .then(function(){ toast('已打开系统分享'); })
+        .catch(function(){ toast('可复制页面链接分享给朋友'); });
+    } else {
+      toast('可点击“复制链接”，把十二星座之罪孽都市分享给朋友');
+    }
+  });
+
+  /* 演员信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var personData = {
+    '沈戈': '沈戈由演员林见出演。为贴近调查记者的状态，她在开机前跟随都市新闻栏目体验采访两周，剧中大量奔跑与翻找档案的手部特写均为实拍。',
+    '江砚': '江砚由演员周叙出演。他在开拍前与夜班民警交流值班节奏，剧中沉默的处理方式来自他对角色的理解：说得越少，判断越重。',
+    '温以宁': '温以宁由演员叶知秋出演。她与剧组护士顾问反复排练社区护理细节，剧本中坦白那场戏的呼吸节奏由演员现场确定。'
+  };
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalBody.textContent = text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-person');
+      openModal(name + ' · 演员信息', personData[name] || '该角色演员信息正在整理中。');
+    });
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var faq = q.parentElement;
+      var open = faq.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  var commentTip = document.getElementById('commentTip');
+  commentBtn.addEventListener('click', function(){
+    var val = (commentInput.value || '').trim();
+    if(val.length < 4){
+      commentTip.textContent = '请至少输入 4 个字再发布。';
+      commentTip.style.color = '#b4453a';
+      toast('评论太短，请补充内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    commentTip.style.color = '';
+    commentTip.textContent = '评论已发布到当前页面（仅本地显示）。';
+    toast('评论已发布');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      toast('邮箱格式不正确');
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！剧集通讯将发送至 ' + val;
+    toast('订阅成功，感谢关注超凡影业');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
